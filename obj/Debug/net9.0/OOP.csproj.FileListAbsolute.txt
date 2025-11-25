@@ -1,0 +1,14 @@
+/Applications/23049215 Bibesh Chaudhar/OOP/bin/Debug/net9.0/OOP
+/Applications/23049215 Bibesh Chaudhar/OOP/bin/Debug/net9.0/OOP.deps.json
+/Applications/23049215 Bibesh Chaudhar/OOP/bin/Debug/net9.0/OOP.runtimeconfig.json
+/Applications/23049215 Bibesh Chaudhar/OOP/bin/Debug/net9.0/OOP.dll
+/Applications/23049215 Bibesh Chaudhar/OOP/bin/Debug/net9.0/OOP.pdb
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/OOP.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/OOP.AssemblyInfoInputs.cache
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/OOP.AssemblyInfo.cs
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/OOP.csproj.CoreCompileInputs.cache
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/OOP.dll
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/refint/OOP.dll
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/OOP.pdb
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/OOP.genruntimeconfig.cache
+/Applications/23049215 Bibesh Chaudhar/OOP/obj/Debug/net9.0/ref/OOP.dll
